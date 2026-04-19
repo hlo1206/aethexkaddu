@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "http://YOUR_BACKEND_IP:YOUR_BACKEND_PORT/api/:path*"
+      "destination": "http://ca-01.rrhosting.eu:7771/api/:path*"
     },
     {
       "source": "/(.*)",
